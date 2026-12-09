@@ -4,6 +4,7 @@ Public privacy policies for Dev NC apps and games, served by GitHub Pages.
 
 - NC PDF Tools: `pdf-tools/index.html` → https://gncgabriel.github.io/devnc-privacy/pdf-tools/
 - Rubblo: `rubblo/index.html` → https://gncgabriel.github.io/devnc-privacy/rubblo/
+- Sorteei (Rand Numbers): `rand-numbers/index.html` → https://gncgabriel.github.io/devnc-privacy/rand-numbers/
 
 This repository is public on purpose: it holds only the policy pages. No code, assets or secrets go here.
 
