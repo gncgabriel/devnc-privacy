@@ -2,6 +2,7 @@
 
 Public privacy policies for Dev NC apps and games, served by GitHub Pages.
 
+- Cafemo: `cafemo/index.html` → https://gncgabriel.github.io/devnc-privacy/cafemo/ (en, pt-BR, es, fr, ar)
 - NC PDF Tools: `pdf-tools/index.html` → https://gncgabriel.github.io/devnc-privacy/pdf-tools/
 - Rubblo: `rubblo/index.html` → https://gncgabriel.github.io/devnc-privacy/rubblo/
 - Sorteei (Rand Numbers): `rand-numbers/index.html` → https://gncgabriel.github.io/devnc-privacy/rand-numbers/
